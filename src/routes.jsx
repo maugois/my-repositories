@@ -8,8 +8,8 @@ export default function AppRoutes () {
     return (
         <BrowserRouter>
             <Routes>
-                <Route exact path="/" element={<Main />} />
-                <Route exact path="/repositorio/:repositorio" element={<Repositorio />} />
+                <Route path="/" element={<Main />} />
+                <Route path="/repositorio/:repositorio" element={<Repositorio />} />
             </Routes>
         </BrowserRouter>
     )
